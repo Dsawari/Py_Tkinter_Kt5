@@ -1,4 +1,4 @@
-##To-Do App
+## To-Do App
 
 A simple desktop To-Do application built with Python and Tkinter.
 This app allows you to create tasks with deadlines, track remaining days, mark tasks as completed, and save tasks locally.
@@ -15,12 +15,12 @@ Features
 - Saves tasks to a local file (tasks.txt)
 - Simple and clean Tkinter GUI
 
-##Technologies Used
+## Technologies Used
 - Python 3
 - Tkinter
 - datetime module
 
-##How It Works
+## How It Works
 - Tasks are stored in a text file.
 - Each task contains:
   Task name
@@ -28,5 +28,5 @@ Features
   Completion status
 - The application loads saved tasks automatically on startup.
 
-##License
+## License
 This project is open-source and free to use.
